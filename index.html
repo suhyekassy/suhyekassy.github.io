@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Suhye Kassy Park — Data Science Field Notes</title>
-<meta name="description" content="I’m a master’s student at Pusan National University’s Graduate School of Data Science.">
+<title>Suhye Park | Data Science</title>
+<meta name="description" content="Suhye Park, MS student in Data Science at Pusan National University. I study how to prioritize transactions for review in anti-money laundering (AML) investigations.">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
 :root{--ink:#191919;--paper:#fffefb;--blue:#1e43ca;--fine:1.3px solid var(--ink);--gap:clamp(26px,3.5vw,66px)}
@@ -30,9 +30,9 @@ aside .row{font-weight:bold;border-block:var(--fine);padding:.6em 0}
 aside .arrow{width:.88em}
 .bio{border-bottom:4px double;padding-bottom:clamp(20px,1.9vw,32px)}
 h1{font:900 clamp(47px,5.4vw,94px)/1.09 "Arial Black",Arial,sans-serif;letter-spacing:-.066em;margin:-.035em 0 .21em -.035em;text-wrap:balance}
-.bio .lead{max-width:40em;letter-spacing:-.034em;font:750 clamp(22px,1.76vw,30px)/1.31 "Segoe UI",Arial,sans-serif;text-wrap:pretty}
-.bio .about{max-width:56em;margin-top:.66em;letter-spacing:-.012em;line-height:1.48;text-wrap:pretty}
-.about a{font-weight:600;text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px;white-space:nowrap}
+
+.bio .about{max-width:44em;margin-top:.4em;font-size:clamp(18px,1.4vw,23px);letter-spacing:-.012em;line-height:1.48;text-wrap:balance}
+.block a:not(.profile-link),.detail a,.about a{font-weight:600;text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px;white-space:nowrap}
 .block li{line-height:1.33;margin:.45em 0;text-wrap:pretty}
 .profile-link{display:block;margin-top:.5em;font:normal .92em Consolas,"Courier New",monospace}
 .section{align-items:baseline;margin:1.25em 0 1.35em;gap:15px}
@@ -62,11 +62,13 @@ dialog img{width:100%;display:block;aspect-ratio:2.6;object-fit:cover;object-pos
 .detail{padding:5%}
 .detail h2{font-family:Georgia,serif;font-size:clamp(27px,2.2vw,35px);letter-spacing:-.04em}
 .detail p{margin-top:1em;line-height:1.5;font-size:clamp(16px,1.05vw,18px)}
-.detail .meta{border-top:var(--fine);margin-top:1.6em;padding-top:1em}
+.recognition{display:block;margin-top:.72em;font-size:.87em;line-height:1.4;color:#203979;font-weight:600;text-wrap:pretty}
+.detail .recognition{margin-top:1.35em;border-top:1px solid #bdbdbd;padding-top:.85em;font-size:.92em}
+.detail a{display:inline-flex;align-items:center;gap:.4em;margin-top:1em}
 html:has(dialog[open]){overflow:hidden}
 @media(max-width:1050px){:root{--gap:24px}main{grid-template-columns:23% 1fr}body{width:92%}.grid{gap:15px}aside{font-size:.94em}.bio p{font-size:21px}.title{font-size:21px}}
 @media(max-width:850px){main{display:flex;flex-direction:column}aside{display:flex;align-items:center;justify-content:flex-start;gap:6%;border:0;border-bottom:var(--fine);padding:0 0 20px}.mascot{width:19%;margin:-10px 0}.block+.block,.block{border:none;padding:0}.block .meta{margin:0 0 8px}aside .row{margin-left:auto;gap:14px}h1{font-size:58px}}
-@media(max-width:640px){body{width:89.5%;font-size:16px}header{font-size:11px;display:flex;gap:0;padding:23px 0 11px}header span:last-child{display:none}header span:nth-child(2){gap:6px}.burst{width:12px}main{margin:20px 0 34px;gap:18px}aside{padding:0 0 18px;gap:4%}.mascot{width:31%;margin:-12px 0}.block{font-size:14px}.block+.block{display:none}aside .row{font-size:12px;gap:4px}.block .meta{margin-bottom:4px;font-size:11px}h1{font-size:clamp(39px,12vw,60px);overflow-wrap:anywhere}.bio p{font-size:20px;line-height:1.35}.section{flex-direction:column;gap:12px;margin:17px 0}.grid{grid-template-columns:1fr;gap:28px}.title{font-size:26px}.card .meta{margin-top:12px;font-size:13px}.summary{margin-top:.35em}.section nav{font-size:14px}footer{font-size:11px}.detail{padding:7%}dialog img{aspect-ratio:2.2}}
+@media(max-width:640px){body{width:89.5%;font-size:16px}header{font-size:11px;display:flex;gap:0;padding:23px 0 11px}header span:last-child{display:none}header span:nth-child(2){gap:6px}main{margin:20px 0 34px;gap:18px}aside{padding:0 0 18px;gap:4%}.mascot{width:31%;margin:-12px 0}.block{font-size:14px}.block+.block{display:none}aside .row{font-size:12px;gap:4px}.block .meta{margin-bottom:4px;font-size:11px}h1{font-size:clamp(39px,12vw,60px);overflow-wrap:anywhere}.bio p{font-size:20px;line-height:1.35}.section{flex-direction:column;gap:12px;margin:17px 0}.grid{grid-template-columns:1fr;gap:28px}.title{font-size:26px}.card .meta{margin-top:12px;font-size:13px}.summary{margin-top:.35em}.section nav{font-size:14px}footer{font-size:11px}.detail{padding:7%}dialog img{aspect-ratio:2.2}}
 @media(max-width:380px){header{font-size:10px}aside .row{display:none}}
 @media(min-width:851px) and (max-width:1190px){.block li{font-size:.96em}.block .meta{letter-spacing:.02em}}
 @media(max-width:850px){
@@ -75,8 +77,8 @@ aside{display:grid;grid-template-columns:18% 1fr auto;column-gap:5%;row-gap:14px
 .block+.block{display:block;grid-row:2;grid-column:1/-1;border-top:var(--fine);padding-top:12px}
 .block+.block .meta{margin-bottom:5px}
 .block li{display:inline-block;line-height:1.6;margin:0}
-.block li:not(:last-child)::after{content:'  ·  ';white-space:pre;color:#2443a3}
-.bio .lead{font-size:21px}
+.block ul{display:flex;flex-wrap:wrap;column-gap:1.5em}
+
 h1{font-size:7.4vw}
 }
 @media(max-width:640px){
@@ -84,24 +86,24 @@ aside{grid-template-columns:28% 1fr auto;column-gap:4%}
 .block+.block{font-size:13px}
 .block .meta{letter-spacing:.02em}
 .profile-link{margin-top:.25em;font-size:.9em}
-.bio .lead{font-size:19px}
-.bio .about{font-size:15px}
-h1{font-size:8.2vw;letter-spacing:-.06em;margin-bottom:.34em}
+
+.bio .about{font-size:17px}.block ul{display:block}.block li{display:block}
+h1{font-size:11.8vw;letter-spacing:-.06em;margin-bottom:.34em}
 }
 @media(max-width:380px){aside{grid-template-columns:30% 1fr}footer{font-size:10px;letter-spacing:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head>
 <body>
-<header><span>Portfolio / Vol. 01</span><span>Data Science <svg class="burst" width="15" height="15" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1V39" stroke="currentColor" stroke-width="4" transform="rotate(0 20 20)"/><path d="M20 1V39" stroke="currentColor" stroke-width="4" transform="rotate(30 20 20)"/><path d="M20 1V39" stroke="currentColor" stroke-width="4" transform="rotate(60 20 20)"/><path d="M20 1V39" stroke="currentColor" stroke-width="4" transform="rotate(90 20 20)"/><path d="M20 1V39" stroke="currentColor" stroke-width="4" transform="rotate(120 20 20)"/><path d="M20 1V39" stroke="currentColor" stroke-width="4" transform="rotate(150 20 20)"/></svg> Field Notes</span><span>Selected work &nbsp; 2026</span></header>
+<header><span>Portfolio</span><span>Data Science</span><span>2026</span></header>
 <main>
 <aside>
 <img class="mascot" src="cat.png" width="300" height="245" style="height:auto" alt="A curious cat watching a golden star in orbit">
-<div class="block"><div class="meta">Profile &nbsp; / &nbsp; 01</div><b>Pusan National University</b><p>Master’s Student<br>Data Science · TSI Lab</p><a class="profile-link" href="https://github.com/suhyekassy">@suhyekassy</a></div>
+<div class="block"><div class="meta">Profile</div><b>Pusan National University</b><p>MS Student in Data Science</p><a href="https://tsi-yoontae.github.io/">TSI Lab</a></div>
 <div class="block"><div class="meta">Research interests</div><ul><li>AI in Finance</li><li>Anti-Money Laundering (AML)</li><li>Fraud Detection Systems (FDS)</li></ul></div>
 <a class="row" href="https://github.com/suhyekassy">GitHub <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></a>
 </aside>
 <section>
-<div class="bio" aria-label="About me"><h1>Suhye Kassy Park</h1><p class="lead">I’m a master’s student at Pusan National University’s Graduate School of Data Science.</p><p class="about">I work in <a href="https://tsi-yoontae.github.io/">TSI Lab</a> with my advisor, Professor Yoontae Hwang. I study which transfers investigators should review first when an account is flagged for possible money laundering.</p></div>
+<div class="bio" aria-label="About me"><h1>Suhye Park</h1><p class="about">I study how to prioritize transactions for review in anti-money laundering (AML) investigations.</p></div>
 <div class="section"><h2>Selected Projects</h2>
 <nav aria-label="Filter projects"><button type="button" aria-controls="projects" aria-pressed="true" data-filter="All">All</button><button type="button" aria-controls="projects" aria-pressed="false" data-filter="Research">Research</button><button type="button" aria-controls="projects" aria-pressed="false" data-filter="Team">Team</button></nav></div>
 <span class="sr-only" role="status"></span>
@@ -109,26 +111,26 @@ h1{font-size:8.2vw;letter-spacing:-.06em;margin-bottom:.34em}
 <a href="#aml" class="card" data-category="Research" data-project="aml" aria-controls="entry-aml" aria-haspopup="dialog">
 <span class="art"><img src="aml.webp" alt=""></span>
 <span class="meta"><span>No. 01 &nbsp; / &nbsp; Research</span><svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></span>
-<span class="title">AML Research</span><span class="summary">Finding key transfers in a flagged account.</span></a>
+<span class="title">AML Research</span><span class="summary">Which transfers should an investigator review first?</span></a>
 <a href="#metro" class="card" data-category="Team" data-project="metro" aria-controls="entry-metro" aria-haspopup="dialog">
 <span class="art"><img src="metro.webp" alt=""></span>
 <span class="meta"><span>No. 02 &nbsp; / &nbsp; Team</span><svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></span>
-<span class="title">Busan Metro</span><span class="summary">Forecasting next-day boardings by station and hour.</span></a>
+<span class="title">Busan Metro</span><span class="summary">Forecasting hourly boardings at each Busan Metro station.</span><span class="recognition">Highest project score in the Machine Learning course</span></a>
 <a href="#care" class="card" data-category="Team" data-project="care" aria-controls="entry-care" aria-haspopup="dialog">
 <span class="art"><img src="care.webp" alt=""></span>
 <span class="meta"><span>No. 03 &nbsp; / &nbsp; Team</span><svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></span>
-<span class="title">EviCARE</span><span class="summary">Checking the evidence behind answers to medical questions.</span></a>
+<span class="title">EviCARE</span><span class="summary">Checking whether medical sources support an answer.</span><span class="recognition">Excellence Award at the K-DS Hackathon</span></a>
 </div></section></main>
-<footer><span>© 2026 Suhye Kassy Park</span><a href="https://github.com/suhyekassy">@suhyekassy <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></a></footer>
+<footer><span>© 2026 Suhye Park</span><a href="https://github.com/suhyekassy">@suhyekassy <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></a></footer>
 <dialog id="entry-aml" aria-labelledby="q-aml">
 <div class="row"><span class="meta">01 &nbsp; / &nbsp; AML Research</span><button type="button" class="close" aria-label="Close">×</button></div>
-<img alt="A magnifying glass follows a gold trail of transfers through a blue network."><div class="detail"><h2 id="q-aml">Which transfers should an investigator look at first?</h2><p>An account can generate hundreds of transfers. A flag on that account still leaves an investigator with the task of finding the transactions that matter.</p><p>My research looks at how to rank individual transfers for anti-money laundering (AML) investigations. I focus on what an investigator can find in the first few transactions they review.</p><div class="meta">Transaction ranking · Machine learning</div></div></dialog>
+<img alt="A magnifying glass follows a trail of transfers through a network."><div class="detail"><h2 id="q-aml">Which transfers should an investigator review first?</h2><p>When an account is flagged for possible money laundering, investigators may have hundreds of transfers to review.</p><p>I study how to rank those transfers and measure how many relevant ones an investigator can find by reviewing just the first few.</p></div></dialog>
 <dialog id="entry-metro" aria-labelledby="q-metro">
 <div class="row"><span class="meta">02 &nbsp; / &nbsp; Busan Metro</span><button type="button" class="close" aria-label="Close">×</button></div>
-<img alt="An orange metro train passes the Busan skyline and Gwangan Bridge at sunset."><div class="detail"><h2 id="q-metro">How many riders will board at each station tomorrow?</h2><p>Our team used XGBoost to forecast hourly boardings for the next service day. We tested whether weather, holidays, baseball games and local events added useful information to past ridership patterns.</p><p>We compared each forecast with a simple baseline. For a Friday at 8 a.m., for example, the baseline averages the boarding counts at that station at 8 a.m. on the previous four Fridays.</p><div class="meta">XGBoost · Time series · Public transit</div></div></dialog>
+<img alt="A metro train passes the Busan skyline and Gwangan Bridge at sunset."><div class="detail"><h2 id="q-metro">How many people will board at each station tomorrow?</h2><p>Our team used XGBoost to predict hourly boardings from past ridership, holidays, weather and local events. We compared each forecast with the average for the same station, weekday and hour over the previous four weeks.</p><p>On a year of test data, the mean absolute error fell from 39.80 to 26.50 passengers per station per hour. We used observed weather for the forecast day. The model still underestimated crowds after baseball games and concerts.</p><p class="recognition">Highest project score in the Machine Learning course</p><a href="https://github.com/suhyekassy/busan-metro-forecasting">View code on GitHub <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></a></div></dialog>
 <dialog id="entry-care" aria-labelledby="q-care">
 <div class="row"><span class="meta">03 &nbsp; / &nbsp; EviCARE</span><button type="button" class="close" aria-label="Close">×</button></div>
-<img alt="A pencil, a medical badge and a highlighted passage on a journal page."><div class="detail"><h2 id="q-care">When should a medical question go unanswered?</h2><p>EviCARE is a research prototype for medical question answering. It retrieves relevant passages, checks the citations in a proposed answer and can withhold the answer when the evidence is insufficient.</p><p>The review dashboard lets us follow a question through the retrieval and citation checks. We can inspect the passages the system selected and see where it decided to stop.</p><div class="meta">Information retrieval · Citation checking</div></div></dialog>
+<img alt="A highlighted passage in a medical journal."><div class="detail"><h2 id="q-care">When should a medical question go unanswered?</h2><p>We built EviCARE for the K-DS Hackathon. It searches medical texts for passages relevant to a question, then checks whether the cited passages support the proposed answer.</p><p>If the evidence is too weak, EviCARE withholds the answer. Reviewers can read the passages and see why the system stopped.</p><p class="recognition">Excellence Award at the K-DS Hackathon</p></div></dialog>
 <script>
 const cards = [...document.querySelectorAll('.card')];
 const filters = document.querySelectorAll('[data-filter]');
