@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Suhye Park | Data Science</title>
 <meta name="description" content="Suhye Park, MS student in Data Science at Pusan National University. I study how to prioritize transactions for review in anti-money laundering (AML) investigations.">
-<link rel="icon" type="image/png" href="favicon.png">
+<link rel="icon" type="image/png" href="sh-icon.png">
 <style>
-:root{--ink:#191919;--paper:#fffefb;--blue:#1e43ca;--fine:1.3px solid var(--ink);--gap:clamp(26px,3.5vw,66px)}
+:root{--ink:#191919;--paper:#fffefb;--accent:#962046;--fine:1.3px solid var(--ink);--gap:clamp(26px,3.5vw,66px)}
 *{box-sizing:border-box}
 body{margin:0 auto;width:90.5%;max-width:1560px;color:var(--ink);background:var(--paper);font:clamp(15px,1.12vw,18px)/1.42 Arial,sans-serif; -webkit-font-smoothing:antialiased}
 a,button{color:inherit;font:inherit;background:transparent;text-decoration:none;border:none;padding:0;cursor:pointer}
-a:hover,button:hover{color:var(--blue)}
-:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
+a:hover,button:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
 .meta,header,footer{font:normal clamp(12px,.95vw,15px)/1.3 Consolas,"Courier New",monospace;text-transform:uppercase;letter-spacing:.05em}
 header,footer,.section,nav,.row{display:flex;align-items:center;justify-content:space-between}
 header{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;padding:clamp(28px,2.6vw,50px) 0 12px;border-bottom:3px solid}
@@ -20,7 +20,7 @@ header span:nth-child(2){display:flex;align-items:center;gap:12px}
 header span:last-child{justify-self:end}
 main{display:grid;grid-template-columns:21% 1fr;gap:var(--gap);margin:clamp(22px,1.8vw,31px) 0 clamp(36px,3.4vw,70px)}
 aside{border-right:var(--fine);padding-right:calc(var(--gap)*.78);line-height:1.48}
-.mascot{display:block;width:100%;max-width:280px;margin:-5% auto 6%}
+.monogram{display:block;width:100%;max-width:245px;margin:0 auto 10%}
 .block{padding-bottom:1.3em}
 .block+.block{border-top:var(--fine);padding-top:.93em}
 .block .meta{margin-bottom:1.06em}
@@ -60,20 +60,31 @@ dialog .row{position:sticky;top:0;background:var(--paper);border-bottom:var(--fi
 .close{font-size:27px;line-height:1;width:32px}
 dialog img{width:100%;display:block;aspect-ratio:2.6;object-fit:cover;object-position:50% 38%}
 .detail{padding:5%}
+#entry-metro{width:min(92%,740px)}
+#entry-metro .detail{padding:4% 5%}
+#entry-metro .row{z-index:1}
+#entry-metro>img{display:none}
+.detail .plot{aspect-ratio:auto;width:100%;height:auto;object-fit:contain;margin:1.25em 0 .25em}
+.detail .finding{font-size:clamp(15px,1.05vw,17px);line-height:1.48;margin:.8em 0}
+.detail .results{display:flex;text-align:left;align-items:start;justify-content:space-between;border-block:1px solid #c5c7c8;padding:1em 0;margin-top:1em}
+.results span{display:grid;gap:5px;font-size:.82em;color:#445261}
+.results b{font:700 clamp(20px,2vw,29px)/1.05 Georgia,serif;color:#112f49}
+.results span:last-child b{color:#932245}
+@media(max-width:500px){.detail .results{gap:8px}.results span{font-size:.75em}}
 .detail h2{font-family:Georgia,serif;font-size:clamp(27px,2.2vw,35px);letter-spacing:-.04em}
 .detail p{margin-top:1em;line-height:1.5;font-size:clamp(16px,1.05vw,18px)}
-.recognition{display:block;margin-top:.72em;font-size:.87em;line-height:1.4;color:#203979;font-weight:600;text-wrap:pretty}
+.recognition{display:block;margin-top:.72em;font-size:.87em;line-height:1.4;color:#852340;font-weight:600;text-wrap:pretty}
 .detail .recognition{margin-top:1.35em;border-top:1px solid #bdbdbd;padding-top:.85em;font-size:.92em}
 .detail a{display:inline-flex;align-items:center;gap:.4em;margin-top:1em}
 html:has(dialog[open]){overflow:hidden}
 @media(max-width:1050px){:root{--gap:24px}main{grid-template-columns:23% 1fr}body{width:92%}.grid{gap:15px}aside{font-size:.94em}.bio p{font-size:21px}.title{font-size:21px}}
-@media(max-width:850px){main{display:flex;flex-direction:column}aside{display:flex;align-items:center;justify-content:flex-start;gap:6%;border:0;border-bottom:var(--fine);padding:0 0 20px}.mascot{width:19%;margin:-10px 0}.block+.block,.block{border:none;padding:0}.block .meta{margin:0 0 8px}aside .row{margin-left:auto;gap:14px}h1{font-size:58px}}
-@media(max-width:640px){body{width:89.5%;font-size:16px}header{font-size:11px;display:flex;gap:0;padding:23px 0 11px}header span:last-child{display:none}header span:nth-child(2){gap:6px}main{margin:20px 0 34px;gap:18px}aside{padding:0 0 18px;gap:4%}.mascot{width:31%;margin:-12px 0}.block{font-size:14px}.block+.block{display:none}aside .row{font-size:12px;gap:4px}.block .meta{margin-bottom:4px;font-size:11px}h1{font-size:clamp(39px,12vw,60px);overflow-wrap:anywhere}.bio p{font-size:20px;line-height:1.35}.section{flex-direction:column;gap:12px;margin:17px 0}.grid{grid-template-columns:1fr;gap:28px}.title{font-size:26px}.card .meta{margin-top:12px;font-size:13px}.summary{margin-top:.35em}.section nav{font-size:14px}footer{font-size:11px}.detail{padding:7%}dialog img{aspect-ratio:2.2}}
+@media(max-width:850px){main{display:flex;flex-direction:column}aside{display:flex;align-items:center;justify-content:flex-start;gap:6%;border:0;border-bottom:var(--fine);padding:0 0 20px}.monogram{width:19%;margin:-10px 0}.block+.block,.block{border:none;padding:0}.block .meta{margin:0 0 8px}aside .row{margin-left:auto;gap:14px}h1{font-size:58px}}
+@media(max-width:640px){body{width:89.5%;font-size:16px}header{font-size:11px;display:flex;gap:0;padding:23px 0 11px}header span:last-child{display:none}header span:nth-child(2){gap:6px}main{margin:20px 0 34px;gap:18px}aside{padding:0 0 18px;gap:4%}.monogram{width:31%;margin:-12px 0}.block{font-size:14px}.block+.block{display:none}aside .row{font-size:12px;gap:4px}.block .meta{margin-bottom:4px;font-size:11px}h1{font-size:clamp(39px,12vw,60px);overflow-wrap:anywhere}.bio p{font-size:20px;line-height:1.35}.section{flex-direction:column;gap:12px;margin:17px 0}.grid{grid-template-columns:1fr;gap:28px}.title{font-size:26px}.card .meta{margin-top:12px;font-size:13px}.summary{margin-top:.35em}.section nav{font-size:14px}footer{font-size:11px}.detail{padding:7%}dialog img{aspect-ratio:2.2}}
 @media(max-width:380px){header{font-size:10px}aside .row{display:none}}
 @media(min-width:851px) and (max-width:1190px){.block li{font-size:.96em}.block .meta{letter-spacing:.02em}}
 @media(max-width:850px){
 aside{display:grid;grid-template-columns:18% 1fr auto;column-gap:5%;row-gap:14px;padding-bottom:15px}
-.mascot{width:100%;margin:0}
+.monogram{width:100%;margin:0}
 .block+.block{display:block;grid-row:2;grid-column:1/-1;border-top:var(--fine);padding-top:12px}
 .block+.block .meta{margin-bottom:5px}
 .block li{display:inline-block;line-height:1.6;margin:0}
@@ -97,7 +108,7 @@ h1{font-size:11.8vw;letter-spacing:-.06em;margin-bottom:.34em}
 <header><span>Portfolio</span><span>Data Science</span><span>2026</span></header>
 <main>
 <aside>
-<img class="mascot" src="cat.png" width="300" height="245" style="height:auto" alt="A curious cat watching a golden star in orbit">
+<img class="monogram" src="sh.webp" width="276" height="221" style="height:auto" alt="SH monogram with pink and lavender lilies">
 <div class="block"><div class="meta">Profile</div><b>Pusan National University</b><p>MS Student in Data Science</p><a href="https://tsi-yoontae.github.io/">TSI Lab</a></div>
 <div class="block"><div class="meta">Research interests</div><ul><li>AI in Finance</li><li>Anti-Money Laundering (AML)</li><li>Fraud Detection Systems (FDS)</li></ul></div>
 <a class="row" href="https://github.com/suhyekassy">GitHub <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></a>
@@ -115,7 +126,7 @@ h1{font-size:11.8vw;letter-spacing:-.06em;margin-bottom:.34em}
 <a href="#metro" class="card" data-category="Team" data-project="metro" aria-controls="entry-metro" aria-haspopup="dialog">
 <span class="art"><img src="metro.webp" alt=""></span>
 <span class="meta"><span>No. 02 &nbsp; / &nbsp; Team</span><svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></span>
-<span class="title">Busan Metro</span><span class="summary">Forecasting hourly boardings at each Busan Metro station.</span><span class="recognition">Highest project score in the Machine Learning course</span></a>
+<span class="title">Busan Metro</span><span class="summary">Can past ridership and event schedules predict tomorrow’s crowds?</span><span class="recognition">Highest project score in the Machine Learning course</span></a>
 <a href="#care" class="card" data-category="Team" data-project="care" aria-controls="entry-care" aria-haspopup="dialog">
 <span class="art"><img src="care.webp" alt=""></span>
 <span class="meta"><span>No. 03 &nbsp; / &nbsp; Team</span><svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></span>
@@ -127,7 +138,7 @@ h1{font-size:11.8vw;letter-spacing:-.06em;margin-bottom:.34em}
 <img alt="A magnifying glass follows a trail of transfers through a network."><div class="detail"><h2 id="q-aml">Which transfers should an investigator review first?</h2><p>When an account is flagged for possible money laundering, investigators may have hundreds of transfers to review.</p><p>I study how to rank those transfers and measure how many relevant ones an investigator can find by reviewing just the first few.</p></div></dialog>
 <dialog id="entry-metro" aria-labelledby="q-metro">
 <div class="row"><span class="meta">02 &nbsp; / &nbsp; Busan Metro</span><button type="button" class="close" aria-label="Close">×</button></div>
-<img alt="A metro train passes the Busan skyline and Gwangan Bridge at sunset."><div class="detail"><h2 id="q-metro">How many people will board at each station tomorrow?</h2><p>Our team used XGBoost to predict hourly boardings from past ridership, holidays, weather and local events. We compared each forecast with the average for the same station, weekday and hour over the previous four weeks.</p><p>On a year of test data, the mean absolute error fell from 39.80 to 26.50 passengers per station per hour. We used observed weather for the forecast day. The model still underestimated crowds after baseball games and concerts.</p><p class="recognition">Highest project score in the Machine Learning course</p><a href="https://github.com/suhyekassy/busan-metro-forecasting">View code on GitHub <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></a></div></dialog>
+<img alt="A metro train passes the Busan skyline and Gwangan Bridge at sunset."><div class="detail"><h2 id="q-metro">Forecasting hourly boardings on Busan Metro</h2><p>Our team tested whether XGBoost could beat a simple forecast for each station and hour. For a Friday at 8 a.m., the baseline averages the previous four Fridays at 8 a.m.</p><div class="results" aria-label="Mean absolute error, boardings per station per hour"><span><b>39.80</b>Four-week MAE</span><span><b>26.50</b>XGBoost MAE</span><span><b>33.4%</b>Lower error</span></div><p class="finding">Across 981,120 station hours, the model cut mean absolute error by 33.4%. Past ridership made the biggest difference. We used observed weather for the forecast day, so real forecasts may be less accurate.</p><img class="plot" src="sajik.svg" width="946" height="516" alt="Average boardings at Sajik Station on scheduled home game days. At 21:00, actual 1,612, XGBoost 1,188 and baseline 760."><p class="finding">On days with a home game scheduled, Sajik Station averaged 1,612 boardings from 9 to 10 p.m. The model predicted 1,188. It caught the evening surge but missed 424 riders on average.</p><p class="recognition">Highest project score in the Machine Learning course</p><a href="https://github.com/suhyekassy/busan-metro-forecasting">Code and experiments on GitHub <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 17L17 3M4 3H17V16" fill="none" stroke="currentColor" stroke-width="1.65"/></svg></a></div></dialog>
 <dialog id="entry-care" aria-labelledby="q-care">
 <div class="row"><span class="meta">03 &nbsp; / &nbsp; EviCARE</span><button type="button" class="close" aria-label="Close">×</button></div>
 <img alt="A highlighted passage in a medical journal."><div class="detail"><h2 id="q-care">When should a medical question go unanswered?</h2><p>We built EviCARE for the K-DS Hackathon. It searches medical texts for passages relevant to a question, then checks whether the cited passages support the proposed answer.</p><p>If the evidence is too weak, EviCARE withholds the answer. Reviewers can read the passages and see why the system stopped.</p><p class="recognition">Excellence Award at the K-DS Hackathon</p></div></dialog>
